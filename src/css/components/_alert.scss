@@ -12,7 +12,7 @@ $section-name: 'success-alert';
   font-size: 16px;
   font-weight: 500;
   z-index: 10000;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  box-shadow: var(--box-shadow);
   animation: fadeInOut 2s ease-in-out;
   width: 100%;
   max-width: 300px;

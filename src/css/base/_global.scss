@@ -7,7 +7,7 @@ html {
   }
 }
 
-body {  
+body {
   display: flex;
   flex-direction: column;
   font-family: var(--font-family);
@@ -25,7 +25,7 @@ main {
 header,
 footer {
   min-height: 50px;
-  background-color: #dbeafe;
+  background-color: var(--color-background-secondary);
   padding: 20px;
 }
 

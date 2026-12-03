@@ -5,7 +5,7 @@ $section-name: 'popular-vacancy';
   max-width: 1600px;
   border-radius: 48px;
   padding-block: 100px;
-  background-color: #f3f4f6;
+  background-color: var(--color-background-primary);
 
   &__container {
     margin-inline: auto;
@@ -75,7 +75,7 @@ $section-name: 'popular-vacancy';
     &__slider {
       margin-right: -15px;
     }
-  }  
+  }
 }
 
 @media (max-width: 767px) {
@@ -88,7 +88,7 @@ $section-name: 'popular-vacancy';
     &__all {
       &-vacancy {
         text-align: center;
-  
+
         & .button--primary {
           width: 100%;
         }
